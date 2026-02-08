@@ -8,7 +8,7 @@ const SvgCrop169 = (props) => (
     fill="none"
     {...props}
   >
-    <path d="M21 6H3v12h18V6zm-2 10H5V8h14v8z" fill="currentColor" />
+    <path d="M21 7H3v10h18V7zm-2 8H5V9h14v6z" fill="currentColor" />
   </svg>
 );
 export default SvgCrop169;

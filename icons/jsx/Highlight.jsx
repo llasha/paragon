@@ -1,15 +1,15 @@
 import * as React from "react";
 const SvgHighlight = (props) => (
   <svg
+    xmlns="http://www.w3.org/2000/svg"
     width={24}
     height={24}
     viewBox="0 0 24 24"
     fill="none"
-    xmlns="http://www.w3.org/2000/svg"
     {...props}
   >
     <path
-      d="m15 16-4 4h10v-4h-6ZM12.06 7.19 3 16.25V20h3.75l9.06-9.06-3.75-3.75ZM15.67 3.584l-2.538 2.539L16.88 9.87l2.538-2.538-3.747-3.748Z"
+      d="m6 14 3 3v5h6v-5l3-3V9H6v5zm5-12h2v3h-2V2zM3.5 5.88l1.41-1.41 2.12 2.12L5.62 8 3.5 5.88zm13.46.71 2.12-2.12 1.41 1.41L18.38 8l-1.42-1.41z"
       fill="currentColor"
     />
   </svg>

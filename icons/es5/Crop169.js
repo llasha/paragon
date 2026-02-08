@@ -7,7 +7,7 @@ const SvgCrop169 = props => /*#__PURE__*/React.createElement("svg", {
   fill: "none",
   ...props
 }, /*#__PURE__*/React.createElement("path", {
-  d: "M21 6H3v12h18V6zm-2 10H5V8h14v8z",
+  d: "M21 7H3v10h18V7zm-2 8H5V9h14v6z",
   fill: "currentColor"
 }));
 export default SvgCrop169;
